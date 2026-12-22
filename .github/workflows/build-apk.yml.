@@ -26,8 +26,8 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract Android project
-        run: unzip -o UROK-EXE-3.1-project(3).zip -d .
-
+        run: unzip -o "UROK-EXE-3.1-project(3).zip" -d .
+        
       - name: Check project folder
         run: ls -la UrokExe_Android
 
